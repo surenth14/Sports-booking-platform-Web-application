@@ -1,0 +1,88 @@
+<nav class="fixed top-0 left-0 right-0 z-50 bg-green-100/80 backdrop-blur-lg border-b border-border">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="/" class="flex items-center space-x-2">
+        <img src="../assets/TURFICS-logo.png" alt="Turfics Logo" class="h-24 w-auto" />
+      </a>
+
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="/turfs" class="flex items-center space-x-2 text-muted-foreground hover:text-foreground transition-colors" data-link>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Find Turfs</span>
+        </a>
+        <a href="#teams" class="flex items-center space-x-2 text-muted-foreground hover:text-foreground transition-colors" data-link>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Join Teams</span>
+        </a>
+        <a href="#tournaments" class="flex items-center space-x-2 text-muted-foreground hover:text-foreground transition-colors" data-link>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M18 16.68V20a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-3.32"/><path d="M12 11.68V22"/><path d="M12 2L12 11.68"/><path d="M12 11.68c-3.28 1.4-5.6 4.3-6 9.32"/><path d="M12 11.68c3.28 1.4 5.6 4.3 6 9.32"/></svg>
+          <span>Tournaments</span>
+        </a>
+      </div>
+
+      <!-- Desktop Actions -->
+      <div class="hidden md:flex items-center space-x-4">
+        <button class="button-ghost">Sign In</button>
+        <button class="button-turf">Get Started</button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="md:hidden button-ghost-icon" id="mobile-menu-button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 menu-icon"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 x-icon hidden"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="md:hidden py-4 border-t border-border hidden" id="mobile-menu">
+      <div class="flex flex-col space-y-4">
+        <a href="/turfs" class="flex items-center space-x-2 text-muted-foreground hover:text-foreground transition-colors py-2" data-link>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Find Turfs</span>
+        </a>
+        <a href="#teams" class="flex items-center space-x-2 text-muted-foreground hover:text-foreground transition-colors py-2" data-link>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Join Teams</span>
+        </a>
+        <a href="#tournaments" class="flex items-center space-x-2 text-muted-foreground hover:text-foreground transition-colors py-2" data-link>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M18 16.68V20a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-3.32"/><path d="M12 11.68V22"/><path d="M12 2L12 11.68"/><path d="M12 11.68c-3.28 1.4-5.6 4.3-6 9.32"/><path d="M12 11.68c3.28 1.4 5.6 4.3 6 9.32"/></svg>
+          <span>Tournaments</span>
+        </a>
+        <div class="flex flex-col space-y-2 pt-4 border-t border-border">
+          <button class="button-ghost justify-start">Sign In</button>
+          <button class="button-turf justify-start">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = mobileMenuButton.querySelector('.menu-icon');
+    const xIcon = mobileMenuButton.querySelector('.x-icon');
+
+    mobileMenuButton.addEventListener('click', () => {
+      const isMenuOpen = mobileMenu.classList.toggle('hidden');
+      if (isMenuOpen) {
+        menuIcon.classList.remove('hidden');
+        xIcon.classList.add('hidden');
+      } else {
+        menuIcon.classList.add('hidden');
+        xIcon.classList.remove('hidden');
+      }
+    });
+
+    // Close mobile menu when a link is clicked
+    mobileMenu.querySelectorAll('[data-link]').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.remove('hidden');
+        xIcon.classList.add('hidden');
+      });
+    });
+  });
+</script>

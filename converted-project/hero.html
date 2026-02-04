@@ -1,0 +1,86 @@
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <!-- Background Image -->
+  <div 
+    class="absolute inset-0 bg-cover bg-center" 
+    style="background-image: url('../assets/hero-turf-modern.jpg');"
+  >
+    <div class="absolute inset-0 bg-black opacity-50"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 container mx-auto px-4 py-20 text-center text-white">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+        Find Your Perfect
+        <span class="block bg-gradient-to-r from-turf-green-light to-energy-orange bg-clip-text text-transparent">
+          Sports Turf
+        </span>
+      </h1>
+      
+      <p class="text-xl md:text-2xl mb-8 text-gray-200 leading-relaxed">
+        Book premium turfs instantly, form balanced teams with AI, and join tournaments. 
+        The future of sports booking is here.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+        <button class="button-hero text-lg px-8 py-4 group turftown-button" data-link="/turfs">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-2 group-hover:animate-bounce transition-transform duration-300"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Find Turfs Near You
+        </button>
+        <button class="button-turf text-lg px-8 py-4 group turftown-button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-2 group-hover:scale-110 transition-transform duration-300"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Join a Team
+        </button>
+      </div>
+
+      <!-- Live Activity Bar -->
+      <div class="bg-black/20 backdrop-blur-sm rounded-2xl p-6 mb-16 border border-white/10 shadow-flow turftown-glow">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex items-center gap-6">
+            <div class="flex items-center gap-2">
+              <div class="w-3 h-3 bg-energy-orange rounded-full live-dot"></div>
+              <span class="text-sm font-medium">Live Now</span>
+            </div>
+            <div class="text-sm">
+              <span class="font-bold text-turf-green-light turftown-float" id="active-users">127</span> players active
+            </div>
+            <div class="text-sm">
+              <span class="font-bold text-energy-orange turftown-float" style="animation-delay: 1s;" id="live-turfs">23</span> turfs available
+            </div>
+          </div>
+          <button class="button-ghost button-sm text-white border-white/20 hover:bg-white/10 turftown-button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 mr-2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Join Live Match
+          </button>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16">
+        <div class="text-center interactive-card bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+          <div class="text-3xl md:text-4xl font-bold text-turf-green-light mb-2 turftown-glow">500+</div>
+          <div class="text-gray-300">Premium Turfs</div>
+        </div>
+        <div class="text-center interactive-card bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+          <div class="text-3xl md:text-4xl font-bold text-energy-orange mb-2 turftown-glow">10K+</div>
+          <div class="text-gray-300">Active Players</div>
+        </div>
+        <div class="text-center interactive-card bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+          <div class="text-3xl md:text-4xl font-bold text-turf-green-light mb-2 turftown-glow">50+</div>
+          <div class="text-gray-300">Tournaments</div>
+        </div>
+        <div class="text-center interactive-card bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+          <div class="text-3xl md:text-4xl font-bold text-energy-orange mb-2 turftown-glow">99.9%</div>
+          <div class="text-gray-300">Booking Success</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 turftown-float">
+    <div class="w-6 h-10 border-2 border-white rounded-full flex justify-center turftown-glow">
+      <div class="w-1 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+    </div>
+  </div>
+</section>
